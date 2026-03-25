@@ -1,6 +1,6 @@
-## **Personas**
+# **Personas**
 
-### **Persona 1: Presenter / Room User**
+## **Persona 1: Presenter / Room User**
 
 **Name:** Alex Chen\
 **Role:** Presenter, guest speaker, workshop facilitator, or staff
@@ -35,7 +35,7 @@ member using the room for an event\
 
 - Needing staff assistance for simple actions
 
-### **Persona 2: CBRIN Staff Content Manager**
+## **Persona 2: CBRIN Staff Content Manager**
 
 **Name:** Mia Roberts\
 **Role:** Staff member responsible for keeping the room display useful
@@ -67,7 +67,7 @@ and professional\
 
 - Not knowing whether updated content is live
 
-### **Persona 3: Event Organiser / Room Booker**
+## **Persona 3: Event Organiser / Room Booker**
 
 **Name:** Sarah Lim\
 **Role:** Person who books the room and coordinates event logistics\
