@@ -2,7 +2,7 @@
 
 ## Overview
 
-- Project Vision
+- [[project version|project version]]
 
 - Requirements
 
@@ -33,5 +33,4 @@
 - [[sprint1-milestone|sprint1-milestone]]
 
 ### Reflection
-- [Reflection]([reflection])
 - [[reflection]]
