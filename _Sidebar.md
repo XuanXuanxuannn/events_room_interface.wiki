@@ -1,6 +1,6 @@
 # [[Events Room Interface Wiki|Home]]
 
-## Overview
+## Project
 - [[Project Vision]]
 - [[Requirements]]
 - [[Scope]]
@@ -12,7 +12,8 @@
 
 ## Project Management
 - [[Risk Register]]
-- [[Tools & Notes]]
+
+## Tools & Notes
 
 ## Meeting Notes
 - [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
