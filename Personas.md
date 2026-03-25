@@ -1,77 +1,98 @@
-Personas
+## **Personas**
 
-Persona 1: Presenter / Room User
+### **Persona 1: Presenter / Room User**
 
-Name: Alex Chen
- Role: Presenter, guest speaker, workshop facilitator, or staff member using the room for an event
- Goals:
+**Name:** Alex Chen\
+**Role:** Presenter, guest speaker, workshop facilitator, or staff
+member using the room for an event\
+**Goals:**
 
-Get content onto the screen quickly
+- Get content onto the screen quickly
 
-Persona 2: CBRIN Staff Content Manager
+- Avoid technical setup delays in front of attendees
 
-Name: Mia Roberts
- Role: Staff member responsible for keeping the room display useful and professional
- Goals:
+- Use their own device without needing staff help
 
-Update billboard content easily
+- Have a fallback option if wireless sharing fails
 
-Show current branding, partner logos, upcoming events, and room information
+**Behaviours:**
 
-Avoid using complex admin systems
+- Arrives shortly before the event starts
 
-Keep the room display looking polished between events
+- Usually brings a laptop or phone
 
-Behaviours:
+- Wants the fewest possible steps
 
-Updates content infrequently, around once a month
+- Has low tolerance for confusing setup screens
 
-Persona 3: Event Organiser / Room Booker
+**Pain points:**
 
-Name: Sarah Lim
- Role: Person who books the room and coordinates event logistics
- Goals:
+- Unclear connection instructions
 
-Ensure the room is ready before participants arrive
+- Wireless connection delays
 
-Confirm the correct event information is shown
+- Not knowing whether the room is ready for presentation
 
-Reduce last-minute setup issues
+- Needing staff assistance for simple actions
 
-Make the room feel professional and organised
+### **Persona 2: CBRIN Staff Content Manager**
 
-Behaviours:
+**Name:** Mia Roberts\
+**Role:** Staff member responsible for keeping the room display useful
+and professional\
+**Goals:**
 
-Checks room readiness before the event
+- Update billboard content easily
 
-Wants to see current or upcoming booking information on display
+- Show current branding, partner logos, upcoming events, and room
+  information
 
-May not personally present, but cares about smooth operation
+- Avoid using complex admin systems
 
-Pain points:
+- Keep the room display looking polished between events
 
-Mismatch between booked event and displayed information
+**Behaviours:**
 
-Slow setup causing event delays
+- Updates content infrequently, around once a month
 
-No clear indication of what is currently happening in the room
+- Is not a developer and does not want technical maintenance work
 
-4. Create personas, scenarios, user stories, and acceptance criteria
+- Prefers a simple dashboard with only essential options
 
-Task Summary
+**Pain points:**
 
-Create 2 to 3 concise personas based on the client’s described user groups.
+- Overly complex management tools
 
-At least 2 personas
+- Having to edit code or deal with technical deployment
 
-Goals, pain points, and context for each persona
+- Not knowing whether updated content is live
 
-Personas match the client’s described users
+### **Persona 3: Event Organiser / Room Booker**
 
-Recommended personas: presenter, staff content manager, and event organiser.
+**Name:** Sarah Lim\
+**Role:** Person who books the room and coordinates event logistics\
+**Goals:**
 
-—Techincal
+- Ensure the room is ready before participants arrive
 
-5. Research screen-sharing solution options
+- Confirm the correct event information is shown
 
-Task Summary
+- Reduce last-minute setup issues
+
+- Make the room feel professional and organised
+
+**Behaviours:**
+
+- Checks room readiness before the event
+
+- Wants to see current or upcoming booking information on display
+
+- May not personally present, but cares about smooth operation
+
+**Pain points:**
+
+- Mismatch between booked event and displayed information
+
+- Slow setup causing event delays
+
+- No clear indication of what is currently happening in the room
