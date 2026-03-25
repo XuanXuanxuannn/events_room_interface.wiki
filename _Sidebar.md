@@ -1,16 +1,36 @@
 # Wiki Navigation
 
-## Home
+## Overview
 
-## Main
+### Project Vision
 
-## Tools & Notes
+### Requirements
 
-## Meeting Notes
+### Scope
+
+
+
+## Requirements & Analysis
+
+### Personas
+
+### Scenarios
+
+### User Stories
+
+
+## Project Management
+
+### Risk Register
+
+### Tools & Notes
+
+### Meeting Notes
 - [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
 
-## Milestone
+### Milestone
 - [[sprint1-milestone|sprint1-milestone]]
 
-## Reflection
+## Supporting
+### Reflection
 - [[reflection]]
