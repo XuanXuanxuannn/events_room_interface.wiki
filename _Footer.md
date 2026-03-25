@@ -10,9 +10,10 @@ Key features of the system include:
 
 - Fast and intuitive connection (target: within 30 seconds)  
 - Multiple sharing options (wireless, file upload, HDMI fallback)  
-- Automatic mode switching between presentation and billboard  
-- Easy-to-use dashboard for staff to update content  
+- Easy-to-use dashboard for staff to manage whole system
 - Low-cost and maintainable deployment using a companion device  
+
+
 
 
 When the screen is not in use, the system automatically switches to a screensaver (billboard) mode, displaying dynamic CBRIN content such as upcoming events, partner information, and room booking details. This allows the display to remain useful and engaging even when idle.
