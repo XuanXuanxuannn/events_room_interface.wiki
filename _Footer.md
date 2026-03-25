@@ -6,8 +6,6 @@ This project aims to develop a smart event room display system for the Canberra 
 
 The platform enables users to quickly share content through multiple connection options, including wireless screen sharing, local file upload, and HDMI as a reliable fallback. This ensures a smooth and consistent presentation experience across different devices and situations.
 
-When the screen is not in use, the system automatically switches to a screensaver (billboard) mode, displaying dynamic CBRIN content such as upcoming events, partner information, and room booking details. This allows the display to remain useful and engaging even when idle.
-
 Key features of the system include:
 
 - Fast and intuitive connection (target: within 30 seconds)  
@@ -15,6 +13,9 @@ Key features of the system include:
 - Automatic mode switching between presentation and billboard  
 - Easy-to-use dashboard for staff to update content  
 - Low-cost and maintainable deployment using a companion device  
+
+
+When the screen is not in use, the system automatically switches to a screensaver (billboard) mode, displaying dynamic CBRIN content such as upcoming events, partner information, and room booking details. This allows the display to remain useful and engaging even when idle.
 
 The system runs on a companion computer connected to a large display and operates in two main modes:
 
