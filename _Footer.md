@@ -23,4 +23,5 @@ The system runs on a companion computer connected to a large display and operate
 
 Overall, the project aims to improve the usability, reliability, and overall experience of CBRIN’s event spaces.
 
-## Main
+### Main
+
