@@ -1,6 +1,4 @@
-# Wiki Navigation
-
-## [[Home]]
+# Wiki Navigation[[Home]]
 
 ## Overview
 - [[Project Vision]]
