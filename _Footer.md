@@ -12,8 +12,6 @@ Key features of the system include:
 - Low-cost and maintainable deployment using a companion device  
 
 
-
-
 When the screen is not in use, the system automatically switches to a screensaver (billboard) mode, displaying dynamic CBRIN content such as upcoming events, partner information, and room booking details. This allows the display to remain useful and engaging even when idle.
 
 The system runs on a companion computer connected to a large display and operates in two main modes:
@@ -22,6 +20,3 @@ The system runs on a companion computer connected to a large display and operate
 - **Screensaver Mode**: Rotating branded content and event information  
 
 Overall, the project aims to improve the usability, reliability, and overall experience of CBRIN’s event spaces.
-
-# Main
-
