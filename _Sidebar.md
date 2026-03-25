@@ -1,7 +1,8 @@
 # Wiki Navigation
 
+## [[Home]]
+
 ## Overview
-- [[Home]]
 - [[Project Vision]]
 - [[Requirements]]
 - [[Scope]]
