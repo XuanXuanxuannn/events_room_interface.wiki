@@ -1,4 +1,4 @@
-# [[Wiki Navigation|Home]]
+# [[events room interface Wiki|Home]]
 
 ## Overview
 - [[Project Vision]]
