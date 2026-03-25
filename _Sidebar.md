@@ -1,30 +1,19 @@
 # Wiki Navigation
 
 ## Overview
-
-- [[project version|project version]]
-
-- Requirements
-
-- Scope
-
-
+- [[Home]]
+- [[Project Vision]]
+- [[Requirements]]
+- [[Scope]]
 
 ## Requirements & Analysis
-
-- Personas
-
-- Scenarios
-
-- User Stories
-
+- [[Personas]]
+- [[Scenarios]]
+- [[User Stories]]
 
 ## Project Management
-
-- Risk Register
-
-- Tools & Notes
-
+- [[Risk Register]]
+- [[Tools & Notes]]
 
 ## Meeting Notes
 - [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
