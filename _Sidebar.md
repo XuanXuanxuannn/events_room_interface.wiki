@@ -32,5 +32,5 @@
 - [[sprint1-milestone|sprint1-milestone]]
 
 ## Supporting
-### ![Reflection]([reflection])
+### [Reflection]([reflection])
 - [[reflection]]
