@@ -25,12 +25,13 @@
 
 - Tools & Notes
 
-- Meeting Notes
+
+## Meeting Notes
 - [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
 
-- Milestone
+## Milestone
 - [[sprint1-milestone|sprint1-milestone]]
 
-## Supporting
+### Reflection
 - [Reflection]([reflection])
 - [[reflection]]
