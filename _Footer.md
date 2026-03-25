@@ -1,7 +1,5 @@
 # Project Overview:
 
-### Project Description
-
 This project aims to develop a smart event room display system for the Canberra Innovation Network (CBRIN), designed to make presentations simple, fast, and accessible for all users. The system focuses on usability, ensuring that anyone can connect and start presenting within 30 seconds, without requiring technical assistance.
 
 The platform enables users to quickly share content through multiple connection options, including wireless screen sharing, local file upload, and HDMI as a reliable fallback. This ensures a smooth and consistent presentation experience across different devices and situations.
