@@ -5,7 +5,7 @@
 - [[Requirements]]
 - [[Scope]]
 
-## Requirements & Analysis
+## Personas & Scenarios and User Stories
 - [[Personas]]
 - [[Scenarios]]
 - [[User Stories]]
