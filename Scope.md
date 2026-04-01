@@ -1,148 +1,79 @@
-# Project Vision
-
-The CBRIN Event Space Smart Platform aims to make CBRIN’s event rooms easier to use by providing a simple screen-sharing and display system that helps users connect quickly, present with minimal confusion, and show branded room and event information when the screen is idle. The platform should be low-cost, easy to operate, require little or no access control, and integrate with existing booking information through API-based display rather than becoming a full booking system itself.
-
----
-
-# Functional Requirements
-
-These describe what the system must do, in terms of input, output, interface, response to events, and clear/precise behavior.
-
-## FR1. Dual-mode operation
-The system shall operate in two modes:
-1. Connection Mode for active presentation use.
-2. Screensaver/Billboard Mode when the screen is not being used.
-
-## FR2. Wireless sharing
-The system shall allow a user to connect and share content wirelessly from commonly used personal devices such as laptops and phones. The brief explicitly expects cross-platform support similar to AirPlay/ScreenShare-style workflows.
-
-## FR3. Local-network file upload
-The system shall allow a user to upload presentation files through a simple web page or app on the local network. At minimum, PowerPoint and PDF must be supported.
-
-## FR4. HDMI fallback
-The system shall support an HDMI-based fallback connection path when wireless sharing is unavailable or unsuitable.
-
-## FR5. On-screen connection guidance
-The system shall display clear, friendly, easy-to-follow instructions for each available connection option.
-
-## FR6. Automatic mode switching
-The system shall detect when a user is trying to connect and switch modes automatically between Connection Mode and Screensaver Mode.
-
-## FR7. Billboard content display
-The system shall display rotating content including:
-- upcoming events  
-- community highlights  
-- partner and sponsor logos  
-- booking information  
-- branded visuals  
-
-## FR8. Content rotation
-The billboard shall rotate through content items automatically.
-
-## FR9. Booking integration
-The system shall retrieve booking information from an existing API rather than building a new booking system.
-
-## FR10. Staff dashboard
-The system shall provide a simple dashboard for staff to update content without coding.
-
-## FR11. Simple access
-The system shall require minimal or no login barriers.
-
-## FR12. Single presenter
-The system shall support one active presenter at a time.
-
-## FR13. Companion device
-The system shall run on a mini PC connected via HDMI.
-
-## FR14. Hardware recommendation
-The project shall include evaluation of suitable hardware options.
-
-## FR15. MVP scope
-Stretch features (booking system, AV presets) are excluded from the initial MVP.
-
----
-
-# Non-functional Requirements
-
-These describe the quality of the system.
-
-## NFR1. Usability
-The system shall be simple and intuitive with minimal user confusion.
-
-## NFR2. Low latency
-Connection and startup delay should be minimal.
-
-## NFR3. Reliability
-The system shall provide stable performance with fallback options.
-
-## NFR4. Cross-platform compatibility
-Supports Windows, Mac, iOS, and Android.
-
-## NFR5. Maintainability
-Easy to maintain and update by staff.
-
-## NFR6. Simple administration
-Minimal training required.
-
-## NFR7. Affordability
-Solution should fit within a low-thousands budget.
-
-## NFR8. Visual quality
-Display should be high-resolution and professional.
-
-## NFR9. Branding consistency
-UI should align with CBRIN branding.
-
-## NFR10. Network suitability
-Works well in existing Wi-Fi conditions.
-
-## NFR11. Scalability
-Supports future expansion (e.g., booking integration, AV presets).
-
-## NFR12. Stakeholder fit
-Solution tailored to CBRIN’s workflow.
-
----
-
 # Project Scope
 
-- Design and implement software for a companion computer connected to the display  
-- Account for external hardware (mini PC via HDMI)  
-- Research suitable hardware options  
+The project will design and implement software for a companion computer connected to CBRIN’s large LED display.
 
-## Connection Mode
+Because the display does not include a built-in computer, the solution must operate through an external device, such as a mini PC, connected via HDMI. The project scope therefore includes consideration of suitable companion hardware, with particular attention to performance, wireless capability, reliability, and cost.
 
-- Supports active presentation  
-- Allows:
-  - wireless sharing  
-  - file upload  
-  - HDMI fallback  
-- Provides clear on-screen instructions  
-- Minimises need for technical support  
-
-## Screensaver Mode
-
-- Activates when idle  
-- Displays rotating content:
-  - events  
-  - highlights  
-  - sponsor logos  
-  - booking info  
-  - branding  
-- Includes admin interface for easy updates  
+The proposed system will be built around two primary operating modes: **Connection Mode** and **Screensaver Mode**.
 
 ---
 
-# Prioritisation
+## 1. Connection Mode
 
-## Highest Priority
-- Screen connection and sharing  
-- Fast, reliable, low-confusion setup  
+Connection Mode represents the active presentation state of the platform and is the highest-priority part of the project.
 
-## Second Priority
-- High-quality screensaver display  
-- Easy content management  
+In this mode, the system must allow users to place content on the display through multiple connection methods, including:
 
-## Stretch Goals
-- Booking integration  
-- AV presets  
+- wireless screen sharing
+- file upload through a simple web page or local application
+- HDMI connection as a fallback option
+
+The system should provide clear, user-friendly on-screen instructions for each connection method so that presenters can begin quickly and with minimal confusion. A key goal of this mode is to reduce or eliminate the need for technical support during presentation setup.
+
+### Connection Mode Priorities
+
+- support fast and reliable presentation setup
+- minimise user confusion during connection
+- reduce dependence on staff assistance
+- provide a practical fallback option when wireless sharing is unavailable
+
+---
+
+## 2. Screensaver Mode
+
+Screensaver Mode represents the idle state of the platform when no user is actively connected.
+
+In this mode, the display should function as a digital billboard for CBRIN, ensuring that the screen continues to provide value even when it is not being used for presentations. The system should support rotating visual content such as:
+
+- upcoming events
+- short event descriptions
+- community highlights
+- partner and sponsor logos
+- room booking information
+- branded visuals
+
+The screensaver display should appear polished, professional, and suitable for full-resolution presentation on the large LED screen.
+
+To support ongoing use, the project should also include an administrative interface or content-management tool that allows CBRIN staff to update displayed information easily without requiring coding knowledge.
+
+### Screensaver Mode Priorities
+
+- deliver a polished and professional full-resolution display
+- promote CBRIN activities, partners, and branding
+- keep content easy for staff to manage and update
+- ensure the display remains useful during idle periods
+
+---
+
+## 3. Prioritisation Within Scope
+
+The project scope is prioritised as follows.
+
+### Highest Priority
+
+- screen connection and sharing
+- quick, reliable, and low-confusion presentation setup
+
+### Second High Priority
+
+- polished full-resolution screensaver or marketing-display functionality
+- easy staff management of displayed content
+
+### Stretch Goals
+
+The following features are considered optional and should only be explored if time and resources permit:
+
+- room-booking integration
+- sound or AV presets
+
+These stretch goals are not part of the core deliverable and should not delay or compromise the implementation of the primary presentation and screensaver functions.
