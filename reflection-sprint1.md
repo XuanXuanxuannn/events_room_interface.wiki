@@ -2,7 +2,7 @@
 
 ### 1. What Went Well
 
-One of the main strengths of this sprint was the team’s ability to quickly understand the client’s requirements and translate them into structured outputs. Through the initial meeting notes and follow-up discussions, the team successfully identified key system components, including screen sharing, billboard display, and booking system integration. This helped establish a clearer project direction during the sprint.
+One of the main strengths of this sprint was the team’s ability to fully understand the client’s requirements and translate them into structured outputs. Through the initial meeting notes and follow-up discussions, the team successfully identified key system components, including screen sharing, billboard display, etc., and broke them into parts. This helped establish a clearer project direction during the sprint.
 
 Another aspect that worked well was the development of user-centred artefacts, such as personas, scenarios, and user stories. By defining representative users like the presenter (Alex), staff content manager (Mia), and event organiser (Sarah), the team was able to ground design decisions in realistic usage contexts. For example, in the solution comparison, the team considered not only technical strengths and limitations but also how well each solution would support real workflows, such as quick connection before a presentation and simple content updates by non-technical staff.
 
