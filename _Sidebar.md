@@ -14,7 +14,8 @@
 - [[Risk Register]]
 
 ## Tools & Notes
-- [[Database|Database_design]]
+- [[Database_design|Database_design]]
+- [[Database_Usage|Database_Usage]]
 
 ## Meeting Notes
 - [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
