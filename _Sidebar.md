@@ -15,7 +15,7 @@
 
 ## Tools & Notes
 - [[Database_design|Database_design]]
-- [[Database_Usage|Database_Usage]]
+- [[Database_usage|Database_usage]]
 
 ## Meeting Notes
 - [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
