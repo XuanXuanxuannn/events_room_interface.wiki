@@ -88,67 +88,48 @@ Fields:
 - synced_at: Last sync time
 
 ---
+## ER Diagram
+
 ```mermaid
 erDiagram
+
     CONTENT_ITEMS {
         int id PK
         string title
         string type
-        text description
-        string media_url
-        boolean is_active
-        int display_order
-        datetime start_time
-        datetime end_time
-        datetime created_at
-        datetime updated_at
     }
 
     UPLOADED_FILES {
         int id PK
         string filename
-        string file_type
-        string file_path
-        string uploaded_by
-        datetime uploaded_at
-        datetime expires_at
-        string status
     }
 
     DISPLAY_SESSIONS {
         int id PK
-        string session_type
-        datetime started_at
-        datetime ended_at
-        string device_type
-        string status
         int uploaded_file_id FK
-        text notes
     }
 
     SCREEN_STATE {
         int id PK
-        string mode
         int current_content_id FK
         int current_session_id FK
-        datetime last_changed_at
     }
 
     BOOKING_EVENTS {
         int id PK
-        string external_event_id
         string title
-        datetime start_time
-        datetime end_time
-        string organiser
-        string location
-        string source
-        datetime synced_at
     }
 
-    UPLOADED_FILES ||--o{ DISPLAY_SESSIONS : "used in"
-    CONTENT_ITEMS ||--o{ SCREEN_STATE : "current content"
-    DISPLAY_SESSIONS ||--o{ SCREEN_STATE : "active session"
+    UPLOADED_FILES ||--o{ DISPLAY_SESSIONS : used_in
+    CONTENT_ITEMS ||--o{ SCREEN_STATE : current_content
+    DISPLAY_SESSIONS ||--o{ SCREEN_STATE : active_session
+```
+
+## Relations Explanation
+
+- Uploaded files are used in display sessions  
+- Content items are shown in screen state  
+- Display sessions control presentation mode  
 ---
 
 ## 3. Relationships
