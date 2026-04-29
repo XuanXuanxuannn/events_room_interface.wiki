@@ -88,7 +88,7 @@ Fields:
 - synced_at: Last sync time
 
 ---
-
+```mermaid
 erDiagram
     CONTENT_ITEMS {
         int id PK
