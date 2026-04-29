@@ -149,7 +149,6 @@ erDiagram
     UPLOADED_FILES ||--o{ DISPLAY_SESSIONS : "used in"
     CONTENT_ITEMS ||--o{ SCREEN_STATE : "currently displays"
     DISPLAY_SESSIONS ||--o{ SCREEN_STATE : "current active session"
-
 ---
 
 ## 3. Relationships
