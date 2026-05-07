@@ -23,8 +23,8 @@
 - [[2026-04-05 Meeting|meeting_notes 2026-04-05-meeting]]
 
 ## Milestone
-- [[milestones]]
+- [[Milestones]]
 
 ### Reflection
-- [[reflection-sprint1|reflection-sprint1]]
-- [[reflection-sprint2|reflection-sprint2]]
+- [[Reflection-sprint1|reflection-sprint1]]
+- [[Reflection-sprint2|reflection-sprint2]]
