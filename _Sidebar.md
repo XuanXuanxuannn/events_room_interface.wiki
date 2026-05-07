@@ -26,5 +26,5 @@
 - [[Milestones]]
 
 ### Reflection
-- [[Reflection-sprint1|reflection-sprint1]]
-- [[Reflection-sprint2|reflection-sprint2]]
+- [[Reflection-sprint1|Reflection-sprint1]]
+- [[Reflection-sprint2|Reflection-sprint2]]
