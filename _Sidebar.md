@@ -19,7 +19,7 @@
 
 ## Meeting Notes
 - [[2026-03-19 Meeting]]
-- [[2026-03-26 Meeting]
+- [[2026-03-26 Meeting]]
 - [[2026-04-05 Meeting]]
 
 ## Milestone
