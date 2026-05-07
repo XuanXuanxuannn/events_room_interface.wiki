@@ -14,17 +14,17 @@
 - [[Risk Register]]
 
 ## Tools & Notes
-- [[Database_design|Database_design]]
-- [[Database_usage|Database_usage]]
+- [[Database_design]]
+- [[Database_usage]]
 
 ## Meeting Notes
-- [[2026-03-19 Meeting|meeting_notes 2026-03-19-meeting]]
-- [[2026-03-26 Meeting|meeting_notes 2026-03-26-meeting]]
-- [[2026-04-05 Meeting|meeting_notes 2026-04-05-meeting]]
+- [[2026-03-19 Meeting]]
+- [[2026-03-26 Meeting]
+- [[2026-04-05 Meeting]]
 
 ## Milestone
 - [[Milestones]]
 
 ### Reflection
-- [[Reflection-sprint1|Reflection-sprint1]]
-- [[Reflection-sprint2|Reflection-sprint2]]
+- [[Reflection-sprint1]]
+- [[Reflection-sprint2]]
