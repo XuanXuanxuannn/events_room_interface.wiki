@@ -10,6 +10,7 @@
 - [[Scenarios]]
 - [[User Stories]]
 - [[MVP Scope & Out of Scope]]
+- [[Sprint Plan]]
 
 ## Project Management
 - [[Risk Register]]
