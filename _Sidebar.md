@@ -9,6 +9,7 @@
 - [[Personas]]
 - [[Scenarios]]
 - [[User Stories]]
+- [[MVP Scope & Out of Scope]]
 
 ## Project Management
 - [[Risk Register]]
