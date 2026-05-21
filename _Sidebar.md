@@ -26,6 +26,7 @@
 - [[2026-04-23 Meeting]]
 - [[2026-04-30 Meeting]]
 - [[2026-05-07 Meeting]]
+- [[2026-05-14 Meeting]]
 
 ## Milestone
 - [[Milestones]]
