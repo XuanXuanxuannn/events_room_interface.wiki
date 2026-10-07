@@ -1,114 +1,215 @@
-# Reflection — 24 September to 7 October 2026
+# Team Reflection — 24 September to 7 October 2026
 
 ## Overview
 
-During the past two weeks, the project moved further from implementation toward integration, testing, documentation, and final project presentation. My main focus was on supporting the database and system integration work, reviewing the behaviour of the prototype in a more realistic environment, improving project documentation, and contributing to the preparation of the final poster and pitch.
+During the past two weeks, our project moved from mainly developing individual features toward integrating, testing, documenting, and presenting the system as a complete solution.
 
-A key change in my thinking during this period was that the project was no longer mainly about adding new functionality. The more important question became whether the existing system could work reliably as one complete workflow. This included the presenter interface, backend and database state, Raspberry Pi, and the event-room display.
+The main focus of the team was no longer simply adding more functionality. Instead, we concentrated on whether the existing components could work together reliably as an end-to-end prototype. This included the presenter interface, billboard interface, backend, database, Raspberry Pi, and event-room display.
 
-## Progress and Contribution
+The recent team meetings also reflected this shift. Discussions increasingly focused on system integration, practical room behaviour, fallback options, testing, documentation, and how to communicate the project clearly for the final Showcase.
 
-### System Integration and Real-Environment Testing
+---
 
-One of the most important areas of work during this period was connecting the software prototype more closely with the Raspberry Pi and the event-room environment.
+## Progress During the Two Weeks
 
-Earlier in the project, individual components could be developed and checked separately. However, integration made it clearer that a working feature in isolation does not necessarily mean that the whole system will behave correctly in the real room.
+### System Integration
 
-Testing the system in a more realistic environment helped us think about practical issues such as:
+One of the most important areas of progress was integrating the different parts of the platform.
 
-- whether the Raspberry Pi could operate reliably as the dedicated room device;
-- whether the system state was correctly reflected on the display;
-- whether presenter and billboard modes behaved as expected;
-- whether networking and connection behaviour remained understandable for users;
-- and whether there was a clear fallback when the preferred presentation method was unavailable.
+Earlier in the project, the frontend, backend, database, and display-related components could be developed and checked separately. During these two weeks, the team focused more on how these components behaved together.
 
-This work reinforced the importance of testing the complete user journey rather than only individual software components.
+The overall system flow became clearer:
 
-## Unit Testing Reflection
+**Presenter Device → Web Platform → Backend + Database → Raspberry Pi → Event Room Display**
 
-I also spent some time considering and carrying out a limited amount of unit testing. This was not a large testing phase, so the current unit test coverage should not be considered comprehensive.
+This helped the team identify that successful implementation of individual components was not enough. The system also needed to maintain consistent state and provide clear behaviour when moving between Presentation Mode and Billboard Mode.
 
-For the testing structure, I referred to the **Smartsheet Basic Agile Testing Template**. The most useful idea from the template was to treat each test as a clearly documented case rather than simply checking whether some code runs.
+A key learning from this stage was that integration introduces issues that may not appear during isolated development. Networking, display state, device behaviour, and user feedback all become more important when the system is tested as a complete workflow.
 
-For our project, the most relevant fields were:
+---
+
+## Raspberry Pi and Event-Room Testing
+
+The Raspberry Pi continued to be an important part of moving the prototype closer to the intended event-room environment.
+
+The team used room-based testing to better understand how the software would behave when connected to dedicated hardware and a physical display.
+
+This testing encouraged us to think about questions such as:
+
+- whether the Raspberry Pi could reliably act as the dedicated room device;
+- whether the correct system state was shown on the display;
+- whether Presentation Mode and Billboard Mode behaved as expected;
+- whether connection instructions were understandable for presenters;
+- and whether a clear fallback remained available when the preferred presentation method could not be used.
+
+This was useful because it moved testing beyond the development environment and closer to the real context in which the platform is intended to operate.
+
+It also reinforced an important principle for the project: although the internal system contains several technical components, the presenter-facing experience should remain simple.
+
+---
+
+## Reflection on Recent Team Meetings
+
+The recent meeting discussions helped the team focus on the difference between technical complexity and user experience.
+
+Internally, the system includes several components and state transitions. However, from the presenter's perspective, the interaction should remain straightforward.
+
+The presenter should mainly need to understand:
+
+- whether the room is ready;
+- how to connect;
+- what the current connection status is;
+- and what alternative option is available if the preferred method does not work.
+
+This led us to continue prioritising clarity rather than introducing unnecessary additional features.
+
+The meetings also reinforced the importance of the two main system modes.
+
+### Presentation Mode
+
+The priority remained reducing setup friction for presenters by providing clear connection information, status information, and fallback options.
+
+### Billboard Mode
+
+When no presentation is active, the room display should still provide value through CBRIN branding, event information, and promotional content.
+
+The team therefore continued to view these two modes not as separate products, but as two experiences provided by the same event-room platform.
+
+Stakeholder feedback and discussion also helped keep the project aligned with practical CBRIN needs rather than expanding the scope unnecessarily.
+
+---
+
+## Testing and Unit Testing Reflection
+
+Testing also became more important during this stage of the project.
+
+Most of our testing so far has focused on integration, manual checking, and behaviour in the event-room environment. We also began doing a limited amount of unit testing, although this part of the project is still relatively small.
+
+For organising our thinking about testing, we referred to the **Smartsheet Basic Agile Testing Template**.
+
+The most useful structure for our project is:
 
 | Field | Purpose |
 |---|---|
-| Test Case / ID | Identify the test clearly |
-| Description | Explain what behaviour is being tested |
-| Expected Result | Define what should happen before running the test |
+| Test Case / Test No. | Identify the test |
+| Description | Describe the behaviour being checked |
+| Expected Result | Define what should happen |
 | Actual Result | Record what actually happened |
-| Pass / Fail | Give a clear test status |
+| Pass / Fail | Show the result clearly |
 | Tester Comments | Record issues or observations |
 
-Some fields in the original template, such as browser and browser version, are more useful for interface testing than for Python `unittest` tests. For backend or database unit tests, the expected result, actual result, pass/fail status, and comments are more valuable.
+This structure is useful because it makes testing more explicit. Instead of only saying that a function was tested, the team can record what behaviour was expected and whether the implementation actually produced that result.
 
-The main lesson from this work was that automated testing is not only about increasing the number of test cases. A smaller number of well-defined tests can still provide useful confidence if they clearly describe the behaviour being verified.
+For unit testing, this is particularly relevant to backend and database behaviour, such as data creation, retrieval, session state, and other predictable operations.
 
-In future work, I would expand the unit tests around database operations and important state changes, while keeping test data isolated so that one test does not affect another.
+However, the amount of unit testing completed during this period was limited, so we do not consider the current automated test coverage comprehensive.
 
-## Reflection on Meetings and Team Discussion
+The main reflection from this work is that testing should become more structured and should ideally be introduced earlier alongside implementation rather than mainly toward the end of development.
 
-The recent meetings were useful because the discussions increasingly focused on how the different parts of the project worked together rather than on isolated features.
-
-A recurring theme was keeping the system simple from the presenter's perspective. Even when the internal architecture involves the web platform, backend, database, Raspberry Pi, and display hardware, the user should not need to understand that complexity.
-
-The discussions also reinforced the importance of clear system feedback. A presenter should be able to understand whether the system is ready, what connection option is available, and what to do if the preferred method does not work.
-
-This helped me understand that technical success and user experience are closely connected. A technically working system can still be difficult to use if its current state or next action is unclear.
-
-Stakeholder feedback also remained important during this stage. Rather than adding unnecessary functionality, the focus remained on the main CBRIN use cases: simple presenting, useful billboard content, straightforward staff management, and a practical room setup.
-
-## Documentation and Poster Preparation
-
-A smaller part of the last two weeks was spent preparing the project poster and organising the information required for the final presentation.
-
-The poster work was useful because it forced us to reduce the project into its most important ideas: the problem, project goals, users, two system modes, architecture, implementation activities, outcomes, and impact.
-
-One useful lesson was the importance of describing the project accurately. For example, it is better to describe the Raspberry Pi work as a **prototype deployment and room-based testing** rather than suggesting that the system is already a finished production deployment.
-
-The poster also showed that technical communication needs a different level of detail from technical documentation. Documentation can explain implementation details, while the poster must communicate the value and main system workflow very quickly.
+---
 
 ## What Went Well
 
-- The project progressed from separate components toward an end-to-end prototype.
-- Raspberry Pi and room-based testing provided more realistic feedback than development-only testing.
-- The project goals remained focused on the real presenter and CBRIN staff experience.
-- Documentation became more aligned with what was actually implemented.
-- The final poster preparation helped clarify the main project story and outcomes.
-- Initial unit testing introduced a more structured way of thinking about expected and actual system behaviour.
+Several aspects of the project progressed well during these two weeks.
+
+The different technical components became more connected, allowing the team to think about the system as an end-to-end prototype rather than a collection of independent features.
+
+Testing with the Raspberry Pi and in a more realistic room environment also provided more useful feedback than development-only testing.
+
+The project scope remained focused on the main user needs:
+
+- simple presenting;
+- clear fallback options;
+- useful idle-screen content;
+- straightforward staff management;
+- and practical room hardware integration.
+
+The team also improved the way the project was documented and described. This became particularly important as we prepared for the final Showcase.
+
+---
 
 ## What Could Be Improved
 
-The biggest area for improvement is testing coverage.
+The main area for improvement is testing coverage and consistency.
 
-Most of the testing so far has been focused on integration and manually checking the working prototype. This is useful for validating the full system, but more automated unit tests would make future changes safer.
+While manual and integration testing have provided useful information, the team could benefit from more automated tests around important backend and database behaviour.
 
-Testing should also be documented more consistently. Instead of relying on informal checks, important behaviours should have a clear expected result, actual result, pass/fail status, and short explanation when a test fails.
+Testing should also be documented more consistently. Recording expected results and actual results would make it easier to understand whether a feature has really been verified and would make regression testing easier after future changes.
 
-Another improvement would be to begin this structured testing earlier in the development process. Adding tests near the end of the project is useful, but introducing them alongside new functionality would make regression problems easier to detect.
+Another improvement would be to test more failure and fallback scenarios.
 
-## Key Learning
+A successful connection is only one part of the user experience. The platform should also behave clearly when a connection fails, when state becomes inconsistent, or when the preferred presentation method is unavailable.
 
-The main lesson from these two weeks is that building a prototype and proving that the prototype works are different tasks.
+The team also learned that integration and real-environment testing should ideally happen continuously rather than being concentrated near the end of the project.
 
-Implementation creates functionality, but integration and testing reveal whether those functions work together in the environment they were designed for.
+---
 
-I also learned that good testing needs both technical execution and clear documentation. A passing test is more useful when the team understands what was tested, what result was expected, and why the result matters.
+## Documentation and Poster Preparation
 
-Finally, the poster and final documentation work showed me the importance of communicating technical work at different levels. Developers need implementation detail, while stakeholders and Showcase visitors need a clear explanation of the problem, solution, evidence, and impact.
+The team also spent some time preparing the final poster and organising the information needed for the project pitch.
+
+Poster production was not the main technical activity during these two weeks, but it was useful for reviewing the project as a whole.
+
+To create the poster, the team had to reduce the project into its most important elements:
+
+- the problem;
+- project goals;
+- stakeholders and users;
+- Presentation Mode and Billboard Mode;
+- system architecture;
+- project activities;
+- outcomes;
+- and impact.
+
+This process helped us identify where some descriptions needed to be more accurate.
+
+For example, the Raspberry Pi work is better described as **prototype deployment and room-based testing** rather than suggesting that the system has already reached a complete production deployment.
+
+The poster work therefore also became a useful exercise in communicating the project honestly and clearly.
+
+---
+
+## Key Team Learning
+
+The most important lesson from these two weeks is that developing a prototype and validating a prototype are different stages of the project.
+
+Implementation answers:
+
+**“Can we build this functionality?”**
+
+Integration and testing answer:
+
+**“Does this functionality work correctly with the rest of the system in the environment where it is intended to be used?”**
+
+The team also learned that technical complexity should remain behind the interface wherever possible.
+
+Even though the platform includes frontend, backend, database, Raspberry Pi, networking, and display components, the user experience should still feel simple.
+
+Another important learning is that testing becomes more valuable when it is clearly documented. Recording the expected result, actual result, and pass/fail status makes testing easier to understand and repeat.
+
+Finally, the final documentation and poster preparation reminded us that technical communication needs to be adapted to its audience. Detailed implementation information is useful for developers, while stakeholders and Showcase visitors need a clear explanation of:
+
+**Problem → Solution → Evidence → Impact**
+
+---
 
 ## Next Steps
 
-For the next stage, I plan to:
+For the next stage, the team plans to:
 
 1. Continue testing the integrated prototype in the event-room environment.
-2. Add more focused unit tests for important backend and database behaviour.
-3. Record important tests using a consistent expected-result / actual-result / pass-fail structure.
-4. Review fallback and failure scenarios rather than testing only successful workflows.
-5. Finalise project documentation and ensure that it accurately reflects the implemented system.
-6. Complete the poster and pitch while keeping the focus on the working prototype and its value to CBRIN.
+2. Verify the complete presenter-to-display workflow.
+3. Expand unit testing for important backend and database behaviour.
+4. Record important tests using a consistent expected-result / actual-result / pass-fail structure.
+5. Test more fallback and failure scenarios.
+6. Continue refining documentation so that it accurately reflects the implemented system.
+7. Finalise the poster and pitch for the Showcase.
+8. Ensure that the final demonstration clearly communicates both the working prototype and its practical value to CBRIN.
+
+---
 
 ## Reference
 
-Smartsheet, **Basic Agile Testing Template**, used as a reference for structuring lightweight test documentation.
+**Smartsheet — Basic Agile Testing Template**
+
+Used as a reference for lightweight Agile test documentation, particularly the use of test descriptions, expected results, actual results, pass/fail status, tester information, and comments.
